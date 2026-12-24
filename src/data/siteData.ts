@@ -3,9 +3,9 @@ export const COMPANY_INFO = {
   tagline: "Build. Create. Innovate.",
   description:
     "A modern digital services company delivering high-performance websites, Android apps, web applications, SEO, and creative design solutions.",
-  whatsappNumber: "919999999999", // Placeholder: Replace with actual WhatsApp number (country code + number, no +)
-  whatsappDisplay: "+91 99999 99999",
-  email: "contact@hktechsolutions.com", // Placeholder
+  whatsappNumber: "919361022124", // Placeholder: Replace with actual WhatsApp number (country code + number, no +)
+  whatsappDisplay: "+91 93610 22124",
+  email: "harikaran191107@gmail.com", // Placeholder
   location: "India (Remote & Global Delivery)",
   upiApps: ["Google Pay", "PhonePe", "Paytm", "BHIM & All UPI Apps"],
   paymentNote:
