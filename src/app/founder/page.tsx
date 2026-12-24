@@ -26,7 +26,7 @@ export default function FounderPage() {
         {/* Founder Photograph Placeholder */}
         <div className="p-6 rounded-2xl bg-slate-100 dark:bg-navy-900 border border-slate-200 dark:border-cyan-500/20 flex flex-col items-center text-center space-y-4">
           <img
-           src="founder.png"
+           src="founder.jpeg"
            alt="Founder of HK TECH SOLUTIONS"
            className="w-40 h-40 rounded-full object-cover border-2 border-cyan-500/50"/>
           <div>
