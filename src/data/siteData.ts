@@ -2,7 +2,7 @@ export const COMPANY_INFO = {
   name: "HK TECH SOLUTIONS",
   tagline: "Build. Create. Innovate.",
   description:
-    "A modern digital services company delivering high-performance websites, Android apps, web applications, SEO, and creative design solutions.",
+    "A modern digital services company delivering high-performance websites, Android apps, and creative design solutions.",
   whatsappNumber: "919361022124", // Placeholder: Replace with actual WhatsApp number (country code + number, no +)
   whatsappDisplay: "+91 93610 22124",
   email: "harikaran191107@gmail.com", // Placeholder
@@ -24,7 +24,7 @@ export interface ServiceItem {
   title: string;
   shortDesc: string;
   fullDesc: string;
-  category: "Development" | "Maintenance & Growth" | "Creative & Content";
+  category: "Development" | "Creative & Content";
   iconName: string;
   features: string[];
   deliverables: string[];
@@ -38,14 +38,14 @@ export const SERVICES: ServiceItem[] = [
     slug: "website-development",
     title: "Website Development",
     shortDesc:
-      "Fast, responsive, SEO-ready websites tailored for businesses, portfolios, and startups.",
+      "Fast, responsive websites tailored for businesses, portfolios, and startups.",
     fullDesc:
       "We build modern, mobile-first websites using clean code and industry-best frameworks. Every website is optimized for speed, accessibility, and search engines.",
     category: "Development",
     iconName: "Globe",
     features: [
       "Custom responsive UI/UX design",
-      "SEO-friendly structure & metadata",
+      "Clean structure & metadata",
       "WhatsApp & contact integration",
       "Fast loading & performance optimization",
     ],
@@ -58,31 +58,6 @@ export const SERVICES: ServiceItem[] = [
     startingPrice: "Quote on WhatsApp",
     whatsappMessage:
       "Hello HK TECH SOLUTIONS, I am interested in Website Development. Please share a quotation.",
-  },
-  {
-    slug: "ecommerce-development",
-    title: "E-commerce Development",
-    shortDesc:
-      "Conversion-focused online stores with product catalogs, cart flows, and smooth checkout.",
-    fullDesc:
-      "Launch your online store with intuitive product browsing, category filtering, and streamlined order workflows designed to maximize customer trust.",
-    category: "Development",
-    iconName: "ShoppingCart",
-    features: [
-      "Product catalog & category management",
-      "Responsive mobile shopping experience",
-      "WhatsApp or UPI order flow integration",
-      "SEO-ready product pages",
-    ],
-    deliverables: [
-      "Storefront deployment",
-      "Product upload guidance",
-      "Google Drive handover",
-    ],
-    timeline: "10–21 days (scope dependent)",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I want to build an E-commerce Website. Please share details.",
   },
   {
     slug: "android-app-development",
@@ -110,109 +85,12 @@ export const SERVICES: ServiceItem[] = [
       "Hello HK TECH SOLUTIONS, I need an Android App developed. Let's discuss my requirements.",
   },
   {
-    slug: "web-applications",
-    title: "Web Applications",
-    shortDesc:
-      "Custom interactive web apps, dashboards, and SaaS tools engineered for scale.",
-    fullDesc:
-      "We engineer full-stack web applications tailored to your business workflows, featuring responsive interfaces, clean architecture, and reliable performance.",
-    category: "Development",
-    iconName: "Layers",
-    features: [
-      "Custom workflow & logic",
-      "Modern React / Next.js architecture",
-      "API & database integration",
-      "Responsive across all screen sizes",
-    ],
-    deliverables: [
-      "Production web application",
-      "Documentation & handover",
-      "Google Drive archive",
-    ],
-    timeline: "14–30+ days (scope dependent)",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I would like to build a custom Web Application.",
-  },
-  {
-    slug: "website-maintenance",
-    title: "Website Maintenance",
-    shortDesc:
-      "Ongoing updates, bug fixes, speed checks, and content refreshes to keep your site healthy.",
-    fullDesc:
-      "Keep your website secure, fast, and up to date without technical headaches. We handle content updates, layout fixes, and performance checks.",
-    category: "Maintenance & Growth",
-    iconName: "Wrench",
-    features: [
-      "Regular content & image updates",
-      "Broken link & bug fixes",
-      "Speed & mobile responsiveness checks",
-      "Backup & Google Drive archiving",
-    ],
-    deliverables: [
-      "Monthly or per-task update reports",
-      "Verified live changes",
-    ],
-    timeline: "Ongoing / On-demand",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I need Website Maintenance support for my existing site.",
-  },
-  {
-    slug: "android-app-maintenance",
-    title: "Android App Maintenance",
-    shortDesc:
-      "App updates, UI refinements, crash fixes, and Android OS compatibility upgrades.",
-    fullDesc:
-      "Ensure your Android app stays compatible with newer Android versions and runs smoothly for your users.",
-    category: "Maintenance & Growth",
-    iconName: "Settings",
-    features: [
-      "Bug & crash resolution",
-      "UI/UX refinements",
-      "SDK & dependency updates",
-      "Performance tuning",
-    ],
-    deliverables: [
-      "Updated APK / AAB",
-      "Changelog summary",
-    ],
-    timeline: "Ongoing / On-demand",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I need Android App Maintenance for my app.",
-  },
-  {
-    slug: "seo",
-    title: "SEO (Search Engine Optimization)",
-    shortDesc:
-      "On-page SEO, technical audits, metadata optimization, and search visibility improvements.",
-    fullDesc:
-      "Improve your website's visibility on search engines with structured metadata, sitemap configuration, speed optimization, and keyword-aligned content.",
-    category: "Maintenance & Growth",
-    iconName: "Search",
-    features: [
-      "Technical SEO & speed audit",
-      "Meta tags, Open Graph & schema setup",
-      "Sitemap.xml & Robots.txt configuration",
-      "On-page keyword optimization",
-    ],
-    deliverables: [
-      "SEO audit & implementation",
-      "Before/after checklist",
-    ],
-    timeline: "5–10 days",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I want to improve my website's SEO. Please share details.",
-  },
-  {
     slug: "poster-design",
     title: "Poster Design",
     shortDesc:
       "Eye-catching digital and print-ready posters for events, promotions, and brands.",
     fullDesc:
-      "Stand out with custom-designed posters crafted for social media, events, product launches, and academic or business promotions.",
+      "Stand out with custom-designed posters crafted for events, product launches, and academic or business promotions.",
     category: "Creative & Content",
     iconName: "Image",
     features: [
@@ -258,7 +136,7 @@ export const SERVICES: ServiceItem[] = [
     shortDesc:
       "Memorable, modern brand marks and logos that define your business identity.",
     fullDesc:
-      "We craft distinctive, scalable logos that work across websites, apps, social media, and print.",
+      "We craft distinctive, scalable logos that work across websites, apps, and print.",
     category: "Creative & Content",
     iconName: "PenTool",
     features: [
@@ -274,52 +152,6 @@ export const SERVICES: ServiceItem[] = [
     startingPrice: "Quote on WhatsApp",
     whatsappMessage:
       "Hello HK TECH SOLUTIONS, I am looking for a custom Logo Design.",
-  },
-  {
-    slug: "content-writing",
-    title: "Content Writing",
-    shortDesc:
-      "Clear, engaging website copy, product descriptions, and brand messaging.",
-    fullDesc:
-      "Communicate your value clearly with well-structured, SEO-friendly copywriting tailored to your audience.",
-    category: "Creative & Content",
-    iconName: "FileText",
-    features: [
-      "Website & landing page copy",
-      "SEO-aligned headings & structure",
-      "Proofread & clarity-focused",
-      "Revisions as per agreed terms",
-    ],
-    deliverables: [
-      "Document delivered via Google Drive & WhatsApp",
-    ],
-    timeline: "2–4 days",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I need Content Writing services.",
-  },
-  {
-    slug: "social-media-design",
-    title: "Social Media Design",
-    shortDesc:
-      "Cohesive social media posts, banners, and promotional graphics for brand growth.",
-    fullDesc:
-      "Keep your social channels consistent and engaging with custom-designed posts, story templates, and campaign banners.",
-    category: "Creative & Content",
-    iconName: "Share2",
-    features: [
-      "Platform-sized graphics (Instagram, LinkedIn, etc.)",
-      "Brand-consistent templates",
-      "Fast turnaround",
-      "Watermarked preview before final delivery",
-    ],
-    deliverables: [
-      "High-res PNG/JPG pack via Google Drive",
-    ],
-    timeline: "1–4 days",
-    startingPrice: "Quote on WhatsApp",
-    whatsappMessage:
-      "Hello HK TECH SOLUTIONS, I need Social Media Design creatives.",
   },
 ];
 
@@ -347,9 +179,9 @@ export const PACKAGES = [
     description:
       "Everything a new startup needs to launch online with a strong, trustworthy digital presence.",
     features: [
-      "Custom Business Website (Responsive + SEO)",
+      "Custom Business Website",
       "Modern Logo Design & Brand Identity",
-      "Social Media Launch Creatives",
+      "Launch-ready Brand Creatives",
       "WhatsApp Enquiry Integration",
       "Startup-friendly bundle pricing",
     ],
@@ -361,11 +193,10 @@ export const PACKAGES = [
     badge: "Tailored",
     highlight: false,
     description:
-      "Full-scale web applications, e-commerce platforms, or Android apps built to your exact specifications.",
+      "Full-scale websites or Android apps built to your exact specifications.",
     features: [
-      "Web App / E-commerce / Android App",
-      "Technical SEO & Performance Optimization",
-      "Ongoing Maintenance Options",
+      "Website / Android App",
+      "Performance Optimization",
       "Dedicated WhatsApp Quotation & Milestones",
       "Google Drive Final Handover",
     ],
@@ -413,11 +244,6 @@ export const MARKETING_OFFERS = [
     desc: "Returning clients receive priority support, loyalty perks, and special cashback offers.",
     badge: "Loyalty",
   },
-  {
-    title: "Social Sharing Discount",
-    desc: "Share your experience or tag us on social media to claim a special sharing discount.",
-    badge: "Share & Earn",
-  },
 ];
 
 export const FAQS = [
@@ -443,7 +269,7 @@ export const FAQS = [
   },
   {
     q: "Is there a warranty period after delivery?",
-    a: "We do not offer a post-delivery warranty period, but you can opt for our Website Maintenance or Android App Maintenance services for ongoing support.",
+    a: "We do not offer a post-delivery warranty period.",
   },
 ];
 
@@ -452,13 +278,7 @@ export const PORTFOLIO_ITEMS = [
     title: "Sample Business Website",
     category: "Website Development",
     desc: "A clean, responsive corporate website layout (placeholder showcase — actual client projects will be added here).",
-    tags: ["Next.js", "Tailwind CSS", "SEO"],
-  },
-  {
-    title: "Sample E-Commerce Storefront",
-    category: "E-commerce Development",
-    desc: "Modern product catalog and mobile-first shopping experience (placeholder showcase).",
-    tags: ["React", "Responsive UI", "WhatsApp Order"],
+    tags: ["Next.js", "Tailwind CSS"],
   },
   {
     title: "Sample Brand & Logo Identity",
@@ -480,11 +300,5 @@ export const TESTIMONIALS = [
     role: "Engineering Student",
     quote:
       "Placeholder testimonial: Real student project and presentation design reviews will be featured here.",
-  },
-  {
-    name: "Business Owner (Placeholder)",
-    role: "Retail & E-commerce",
-    quote:
-      "Placeholder testimonial: Verified client stories and outcomes will be added here.",
   },
 ];

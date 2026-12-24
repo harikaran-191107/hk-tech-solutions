@@ -29,7 +29,7 @@ export default function SuccessStoriesPage() {
           Startup Digital Launch Story
         </h2>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          [Placeholder: This section will highlight how HK TECH SOLUTIONS helped a startup or student project go from an initial WhatsApp consultation to a live website, logo, and social media launch.]
+          [Placeholder: This section will highlight how HK TECH SOLUTIONS helped a startup or student project go from an initial WhatsApp consultation to a live website or logo.]
         </p>
         <Link
           href="/contact"

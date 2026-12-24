@@ -28,14 +28,11 @@ export const metadata: Metadata = {
     template: "%s | HK TECH SOLUTIONS",
   },
   description:
-    "HK TECH SOLUTIONS offers Website Development, E-commerce, Android Apps, Web Applications, SEO, and Creative Design. Direct WhatsApp enquiries & UPI payments.",
+    "HK TECH SOLUTIONS offers Website Development, Android Apps, and Creative Design. Direct WhatsApp enquiries & UPI payments.",
   keywords: [
     "HK TECH SOLUTIONS",
     "Website Development",
-    "E-commerce Development",
     "Android App Development",
-    "Web Applications",
-    "SEO",
     "Logo Design",
     "Poster Design",
     "Student Packages",
@@ -44,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "HK TECH SOLUTIONS | Build. Create. Innovate.",
     description:
-      "Modern digital services: Websites, E-commerce, Android Apps, Web Apps, SEO & Creative Design.",
+      "Modern digital services: Websites, Android Apps & Creative Design.",
     type: "website",
     locale: "en_IN",
     siteName: "HK TECH SOLUTIONS",

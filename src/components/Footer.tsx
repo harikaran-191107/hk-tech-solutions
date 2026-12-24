@@ -103,7 +103,7 @@ export function Footer() {
                   href="/services"
                   className="font-semibold text-blue-600 dark:text-cyan-400 hover:underline"
                 >
-                  View All 12 Services →
+                  View All {SERVICES.length} Services →
                 </Link>
               </li>
             </ul>

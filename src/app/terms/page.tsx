@@ -26,7 +26,7 @@ export default function TermsPage() {
           <strong>3. Previews & Revisions:</strong> Watermarked previews may be shared during review. Revisions are provided according to the agreed terms in your quotation.
         </p>
         <p>
-          <strong>4. Delivery & Warranty:</strong> Final deliverables are sent via WhatsApp and Google Drive. There is no post-delivery warranty period; ongoing support is available via our maintenance services.
+          <strong>4. Delivery & Warranty:</strong> Final deliverables are sent via WhatsApp and Google Drive. There is no post-delivery warranty period.
         </p>
       </div>
     </div>

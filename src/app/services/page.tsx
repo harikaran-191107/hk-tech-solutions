@@ -4,7 +4,7 @@ import { SERVICES, getWhatsAppUrl } from "@/data/siteData";
 
 export const metadata = {
   title: "Our Services",
-  description: "Explore all 12 digital services offered by HK TECH SOLUTIONS.",
+  description: "Explore all digital services offered by HK TECH SOLUTIONS.",
 };
 
 export default function ServicesPage() {
@@ -15,10 +15,10 @@ export default function ServicesPage() {
           What We Do
         </span>
         <h1 className="mt-2 text-4xl font-extrabold text-slate-900 dark:text-white">
-          Our 12 Digital Services
+          Our Digital Services
         </h1>
         <p className="mt-3 text-slate-600 dark:text-slate-300">
-          From full-stack websites and Android apps to SEO and creative design. Click any service for full details or request a WhatsApp quotation.
+          From full-stack websites and Android apps to creative design. Click any service for full details or request a WhatsApp quotation.
         </p>
       </div>
 

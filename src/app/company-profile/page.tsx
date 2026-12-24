@@ -26,13 +26,13 @@ export default function CompanyProfilePage() {
           {[
             { label: "Company Name", value: COMPANY_INFO.name },
             { label: "Tagline", value: COMPANY_INFO.tagline },
-            { label: "Core Focus", value: "Web, Mobile, SEO & Creative Design Services" },
+            { label: "Core Focus", value: "Web, Mobile & Creative Design Services" },
             { label: "Total Services", value: `${SERVICES.length} Specialized Digital Services` },
             { label: "Enquiry Channel", value: "WhatsApp Only (Direct Consultation)" },
             { label: "Payment Methods", value: "UPI Only (Google Pay, PhonePe, Paytm, BHIM)" },
             { label: "Invoicing", value: "Official PDF Invoices & WhatsApp Quotations" },
             { label: "Delivery", value: "WhatsApp & Google Drive" },
-            { label: "Warranty Policy", value: "No post-delivery warranty period (Maintenance plans available)" },
+            { label: "Warranty Policy", value: "No post-delivery warranty period" },
           ].map((row) => (
             <div key={row.label} className="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-2">
               <dt className="font-semibold text-slate-900 dark:text-white">{row.label}</dt>

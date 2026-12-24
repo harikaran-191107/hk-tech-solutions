@@ -52,9 +52,9 @@ export default function HomePage() {
             transition={{ duration: 0.55, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white max-w-4xl mx-auto leading-tight"
           >
-            Digital Solutions Engineered for{" "}
+            All digital projects{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-cyan-400 to-blue-500">
-              Modern Growth
+              In one palce
             </span>
           </motion.h1>
 
@@ -64,7 +64,7 @@ export default function HomePage() {
             transition={{ duration: 0.55, delay: 0.2 }}
             className="mt-6 text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed"
           >
-            Websites, E-commerce, Android Apps, Web Applications, SEO, and Creative Design — delivered with direct WhatsApp support, free limited-time consultations, and UPI-only payments.
+            Websites, Android Apps, and Creative Design — delivered with direct WhatsApp support, free limited-time consultations, and UPI-only payments.
           </motion.p>
 
           <motion.div
@@ -80,23 +80,23 @@ export default function HomePage() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-semibold shadow-lg shadow-blue-500/25 hover:scale-[1.02] transition-transform"
             >
               <MessageCircle className="w-5 h-5" />
-              <span>Enquire on WhatsApp</span>
+              <span>WhatsApp contact</span>
             </a>
             <Link
               href="/services"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl border border-slate-300 dark:border-cyan-500/30 text-slate-800 dark:text-white font-semibold hover:bg-slate-100 dark:hover:bg-white/5 transition-colors"
             >
-              <span>Explore 12 Services</span>
+              <span>Explore the services </span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </motion.div>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-cyan-500" /> Free Limited-Time Consultation
+              <CheckCircle2 className="w-4 h-4 text-cyan-500" /> Free Consultation
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-cyan-500" /> Free Limited Samples
+              <CheckCircle2 className="w-4 h-4 text-cyan-500" /> Free Samples
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-cyan-500" /> Student & Startup Packages
@@ -116,17 +116,17 @@ export default function HomePage() {
             className="space-y-5"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">
-              Welcome to <span className="text-cyan-500">HK TECH SOLUTIONS</span>
+              Welcome to <span className="text-cyan-500">HK TECH SOLUTIONS!</span>
             </h2>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-              We are a technology-driven digital services company focused on helping startups, students, and growing businesses establish a powerful online presence. From custom Next.js websites and Android apps to brand logos and pitch decks, we combine clean engineering with modern design.
+              At HK TECH SOLUTIONS, we turn ideas into impactful digital experiences. We empower students, startups, entrepreneurs and growing businesses with innovative web solutions, Android applications and creative digital services. By combining technology, creativity and modern design, we help bring visions to life and build a stronger digital future.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href="/about"
                 className="px-5 py-2.5 rounded-lg bg-blue-600/10 text-blue-600 dark:text-cyan-400 font-semibold text-sm hover:bg-blue-600/20 transition-colors"
               >
-                About Us →
+                About Us 
               </Link>
               <Link
                 href="/founder"
@@ -153,7 +153,7 @@ export default function HomePage() {
                 Our Digital Services
               </h2>
               <p className="mt-2 text-slate-600 dark:text-slate-400">
-                12 specialized services tailored for businesses, startups, and students.
+               Complete Digital Solutions to Build, Create and Grow."
               </p>
             </div>
             <Link
@@ -310,7 +310,7 @@ export default function HomePage() {
           {/* Achievements Placeholder */}
           <div className="mt-12 p-6 rounded-2xl bg-gradient-to-r from-navy-900 to-navy-800 border border-cyan-500/20 text-white grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {[
-              { label: "Services Offered", value: "12+" },
+              { label: "Services Offered", value: `${SERVICES.length}+` },
               { label: "Payment Mode", value: "100% UPI" },
               { label: "Delivery", value: "Drive & WA" },
               { label: "Milestones", value: "Growing" },
