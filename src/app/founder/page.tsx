@@ -25,12 +25,14 @@ export default function FounderPage() {
       <div className="grid md:grid-cols-3 gap-8 items-start">
         {/* Founder Photograph Placeholder */}
         <div className="p-6 rounded-2xl bg-slate-100 dark:bg-navy-900 border border-slate-200 dark:border-cyan-500/20 flex flex-col items-center text-center space-y-4">
-          <div className="w-40 h-40 rounded-full bg-gradient-to-br from-blue-600/20 to-cyan-500/20 border-2 border-dashed border-cyan-500/50 flex items-center justify-center">
-            <User className="w-16 h-16 text-cyan-500/70" />
-          </div>
+          <img
+  src="/founder.jpg"
+  alt="Founder of HK TECH SOLUTIONS"
+  className="w-40 h-40 rounded-full object-cover border-2 border-cyan-500/50"
+/>
           <div>
             <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-              [Founder Name]
+              HARIKARAN SENTHILNATHAN
             </h2>
             <p className="text-sm text-blue-600 dark:text-cyan-400 font-medium">
               Founder, HK TECH SOLUTIONS
